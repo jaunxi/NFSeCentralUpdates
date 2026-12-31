@@ -1,0 +1,166 @@
+{
+  "atualizado": "2026-12-31",
+  "notas": [
+    {
+      "portal": "NF-e", "id": "jSbrC2dPO8M=", "titulo": "Nota Técnica 2025.002 v1.62", "publicada": "2026-12-24", "documentos": ["NF-e", "NFC-e"],
+      "muda": "A cobrança do IBS e da CBS foi adiada para 01/03/2027. Até 28/02/2027 a SEFAZ aceita as alíquotas de 2026 e as de 2027.",
+      "detalhes": "Aceitas em Produção até 28/02/2027: IBS estadual 0,1% ou 0,05%; IBS municipal 0% ou 0,05%; CBS 0,9% ou 10,40%. É só para teste: até essa data esses valores não entram no total a pagar nem podem ser cobrados do cliente. A versão ajusta seis regras de validação por causa do adiamento.",
+      "paraQuem": "Quem emite NF-e ou NFC-e.",
+      "quando": "Já vale. A cobrança começa em 01/03/2027.",
+      "afeta": "Não", "porque": "O CentralHUB só lê NF-e, e lê as notas com qualquer uma dessas alíquotas."
+    },
+    {
+      "portal": "NF-e", "id": "8//E5DW4zYk=", "titulo": "Nota Técnica 2026.011 v1.01", "publicada": "2026-12-24", "documentos": ["NF-e"],
+      "muda": "Corrige duas regras de validação dos eventos da reforma tributária (2P21-70 e P23-10). Os eventos e as datas são os da versão 1.00.",
+      "paraQuem": "Quem registra os eventos do IBS e da CBS.",
+      "quando": "Já vale.",
+      "afeta": "Não", "porque": "O CentralHUB não registra esses eventos, só mostra os que chegam."
+    },
+    {
+      "portal": "CT-e", "id": "wZKoBZaKXMI=", "titulo": "Nota Técnica CT-e 2027.001 v1.00", "publicada": "2026-12-24", "documentos": ["CT-e"],
+      "muda": "Cria os campos do valor final do frete, já com o IBS e a CBS, no total e em cada componente. O CT-e complementar passa a complementar um CT-e por vez.",
+      "detalhes": "A nota também traz o adiamento da reforma: até 28/02/2027 são aceitas as alíquotas de 2026 e as de 2027 (CBS 0,9% ou 10,40%; IBS estadual 0,1% ou 0,05%; IBS municipal 0% ou 0,05%), só para teste e sem cobrar do tomador. Até lá, o total do documento continua sem somar o IBS e a CBS.",
+      "paraQuem": "Transportadoras que emitem CT-e, CT-e Simplificado e CT-e OS.",
+      "quando": "Um complemento por vez: 01/01/2027. Campos novos: teste em 08/02/2027 e Produção em 01/03/2027.",
+      "afeta": "Não", "porque": "O CentralHUB só lê CT-e, e os campos novos não atrapalham a leitura nem o DACTE."
+    },
+    {
+      "portal": "CT-e", "id": "JOswKWsOtaE=", "titulo": "Nota Técnica CT-e 2026.005 v1.02", "publicada": "2026-12-24", "documentos": ["CT-e"],
+      "muda": "As regras que conferem os campos do Simples Nacional no CT-e só passam a valer em Produção em 01/03/2027. Os campos já podem ser informados.",
+      "paraQuem": "Transportadoras do Simples Nacional.",
+      "quando": "Regras em Produção: 01/03/2027.",
+      "afeta": "Não", "porque": "São regras de quem emite, e o CentralHUB só lê CT-e."
+    },
+    {
+      "portal": "NFS-e", "id": "cronograma-das-releases-da-nota-tecnica-009", "titulo": "Cronograma das Releases da Nota Técnica 009", "publicada": "2026-12-24", "documentos": ["NFS-e"],
+      "muda": "Página com o andamento da Nota Técnica 009. As Releases 1, 2 e 3 já estão em Produção; a Release 4, do Simples Nacional, está em desenvolvimento.",
+      "detalhes": "Desde 23/12/2026 o Emissor Web também emite os serviços novos da reforma (99.02 a 99.05: bens imateriais, locação de imóveis, locação de bens móveis e condomínio).",
+      "paraQuem": "Quem emite NFS-e no padrão nacional.",
+      "quando": "Releases 1 a 3 em Produção desde 08/12/2026.",
+      "afeta": "Em estudo", "porque": "O CentralHUB já emite no leiaute 1.02, das Releases 1 a 3. A Release 4 muda campos do Simples Nacional e vai pedir uma versão nova do programa."
+    },
+    {
+      "portal": "NF-e", "id": "90Ia5C7KrH0=", "titulo": "Nota Técnica 2026.012 v1.00", "publicada": "2026-12-23", "documentos": ["NF-e", "NFC-e"],
+      "muda": "Cria os campos do valor final do produto (o preço da etiqueta), já com o IBS, a CBS e o Imposto Seletivo, e o mesmo para desconto, frete, seguro e outras despesas.",
+      "detalhes": "Os campos que já existem não mudam de sentido: o valor do produto continua sem o IBS, a CBS e o Imposto Seletivo. A nota passa a mostrar o preço em três níveis: sem tributos, com os tributos de hoje e com todos.",
+      "paraQuem": "Quem emite NF-e ou NFC-e, principalmente o varejo.",
+      "quando": "Teste em 25/01/2027 e Produção em 15/03/2027. As regras de preenchimento obrigatório: teste em 15/03/2027 e Produção em 05/04/2027.",
+      "afeta": "Em estudo", "porque": "Hoje o DANFE do CentralHUB calcula o preço com os tributos, porque o XML não o traz. Quando os campos existirem, ele deve usar o valor da própria nota."
+    },
+    {
+      "portal": "NF-e", "id": "nr7t7tVofDY=", "titulo": "Nota Técnica 2026.007 v1.12", "publicada": "2026-12-23", "documentos": ["NF-e"],
+      "muda": "Ajusta as regras da NF-e emitida por quem não tem Inscrição Estadual e só é contribuinte do IBS e da CBS. Passa a aceitar ICMS na nota de importação e o ICMS da UF de destino na devolução.",
+      "detalhes": "É a nota técnica que permite a empresas sem Inscrição Estadual, como prestadoras de serviço, emitir NF-e para vender um bem do ativo ou transferir bens, por exemplo. Essas notas são autorizadas só pela SEFAZ Virtual do Rio Grande do Sul.",
+      "paraQuem": "Empresas sem Inscrição Estadual que precisam emitir NF-e.",
+      "quando": "Teste até 11/01/2027 e Produção em 18/01/2027.",
+      "afeta": "Não", "porque": "O CentralHUB não emite NF-e."
+    },
+    {
+      "portal": "NF-e", "id": "BEIigWk+JUg=", "titulo": "Nota Técnica 2026.013 v1.00", "publicada": "2026-12-18", "documentos": ["NF-e", "NFC-e"],
+      "muda": "Reúne numa nota técnica própria os campos e as regras do Imposto Seletivo, que saem da Nota Técnica 2025.002.",
+      "detalhes": "Traz a base de cálculo, as alíquotas em percentual e por unidade e os dados próprios de bebidas alcoólicas e de cigarros, conforme a Lei 15.588/2026.",
+      "paraQuem": "Quem emite nota de produto sujeito ao Imposto Seletivo, como cigarros e bebidas alcoólicas.",
+      "quando": "Teste em 25/01/2027. Em Produção, os campos em 02/02/2027 e as regras em 15/03/2027.",
+      "afeta": "Não", "porque": "O CentralHUB só lê NF-e, e o DANFE já tem o quadro do Imposto Seletivo."
+    },
+    {
+      "portal": "NFS-e", "id": "nt-011-se-cgnfse-v1-0.pdf", "titulo": "Nota Técnica 011 v1.00", "publicada": "2026-12-18", "documentos": ["NFS-e"],
+      "muda": "Apresenta a NFS-e Digi, um modelo novo de nota para plataformas e serviços digitais, em que as operações são enviadas em lote.",
+      "detalhes": "É a primeira versão do leiaute, voltada ao streaming (subitens 1.03, 1.05 e 1.09 da lista de serviços). As regras de adesão e o ambiente de testes ainda serão publicados.",
+      "paraQuem": "Plataformas digitais e empresas de streaming.",
+      "quando": "Sem data: depende de ato do Comitê Gestor do IBS e da Receita Federal.",
+      "afeta": "Não", "porque": "É um documento separado da NFS-e que o CentralHUB emite e baixa."
+    },
+    {
+      "portal": "NFS-e", "id": "nt-008-se-cgnfse-danfse-20261215-v-1-03-01.pdf", "titulo": "Nota Técnica 008 v1.03.01 (DANFSe)", "publicada": "2026-12-17", "documentos": ["NFS-e"],
+      "muda": "Corrige a fórmula do Total de Ajustes (Deduções/Reduções) do ISSQN no DANFSe.",
+      "paraQuem": "Quem gera o PDF da NFS-e.",
+      "quando": "Já vale.",
+      "afeta": "Sim, desde a 1.5.3", "porque": "O DANFSe do CentralHUB já usa a fórmula corrigida."
+    },
+    {
+      "portal": "NFS-e", "id": "nt-008-se-cgnfse-danfse-v1-03.pdf", "titulo": "Nota Técnica 008 v1.03 (DANFSe)", "publicada": "2026-12-11", "documentos": ["NFS-e"],
+      "muda": "O DANFSe ganha campos do Simples Nacional, e surge o DANFSe Especial, para os serviços novos da reforma (99.02 a 99.05).",
+      "paraQuem": "Quem gera o PDF da NFS-e.",
+      "quando": "Já vale.",
+      "afeta": "Sim, desde a 2.2.3", "porque": "O CentralHUB gera o DANFSe Especial desde a 2.2.3 e mostra os campos do Simples quando a nota os traz."
+    },
+    {
+      "portal": "NF-e", "id": "YtdheW9Fohk=", "titulo": "Nota Técnica 2025.002 v1.61", "publicada": "2026-12-09", "documentos": ["NF-e", "NFC-e"],
+      "muda": "Ajustes em regras de validação do ICMS, do IBS e da CBS: uma regra nova, oito alteradas e duas retiradas.",
+      "paraQuem": "Quem emite NF-e ou NFC-e.",
+      "quando": "Já vale.",
+      "afeta": "Não", "porque": "São regras de quem emite, e o CentralHUB só lê NF-e."
+    },
+    {
+      "portal": "NF-e", "id": "bKlqICSxX2g=", "titulo": "Nota Técnica 2026.010 v1.10 (DANFE)", "publicada": "2026-12-07", "documentos": ["NF-e"],
+      "muda": "O DANFE passa a mostrar o preço cobrado do cliente, já com o IBS, a CBS e o Imposto Seletivo, no produto, no frete, no seguro, no desconto e no total.",
+      "detalhes": "Vale para o DANFE da NF-e (modelo 55), e não para o cupom da NFC-e. Enquanto o XML não tiver campos próprios, os valores impressos podem ser diferentes dos do XML, sem que isso mude o valor fiscal da nota.",
+      "paraQuem": "Quem gera o PDF da NF-e.",
+      "quando": "Produção até 01/2027.",
+      "afeta": "Sim, desde a 2.0.0", "porque": "O DANFE do CentralHUB já segue este modelo."
+    },
+    {
+      "portal": "NF-e", "id": "lCYgbVn2A/A=", "titulo": "Nota Técnica 2026.011 v1.00", "publicada": "2026-12-07", "documentos": ["NF-e"],
+      "muda": "Reúne numa nota técnica própria os eventos do IBS e da CBS e cria 14 novos, como pagamento antecipado, estorno de crédito e consórcio.",
+      "detalhes": "As datas são de quando o serviço fica disponível, e não de quando o registro passa a ser obrigatório: isso depende da legislação.",
+      "paraQuem": "Quem emite ou recebe NF-e e apura o IBS e a CBS.",
+      "quando": "Quatro eventos em Produção em 18/01/2027; os outros dez e os ajustes nos que já existiam, em 05/04/2027.",
+      "afeta": "Não", "porque": "O CentralHUB já conhece o nome de todos esses eventos e os mostra quando chegam. Ele não os registra."
+    },
+    {
+      "portal": "NF-e", "id": "t+PfSKHC1jQ=", "titulo": "Nota Técnica 2025.002 v1.60", "publicada": "2026-12-04", "documentos": ["NF-e", "NFC-e"],
+      "muda": "Versão grande da nota da reforma: campos e grupos novos, nota de débito para a recusa parcial na entrega e dezenas de regras. Os eventos saem dela e vão para a Nota Técnica 2026.011.",
+      "paraQuem": "Quem emite NF-e ou NFC-e.",
+      "quando": "Campos novos em Produção em 14/12/2026. Regras em 22/03/2027 e 26/04/2027.",
+      "afeta": "Não", "porque": "São campos e regras de quem emite, e o CentralHUB continua lendo essas notas."
+    },
+    {
+      "portal": "CT-e", "id": "FFpcPHMUmas=", "titulo": "Nota Técnica CT-e 2026.004 v1.02", "publicada": "2026-12-03", "documentos": ["CT-e"],
+      "muda": "Cria o valor líquido do frete (sem tributos), a contingência offline e o CT-e de multa e juros. Acaba o CT-e Globalizado.",
+      "detalhes": "Cria também dois eventos do tomador que contrata transportador autônomo: o pedido do crédito presumido e o estorno dele.",
+      "paraQuem": "Transportadoras e, nos dois eventos, quem contrata transportador autônomo.",
+      "quando": "Em Produção desde 14/12/2026.",
+      "afeta": "Sim, desde a 2.12.0", "porque": "O CentralHUB passa a mostrar pelo nome o evento novo de estorno do crédito presumido (211111)."
+    },
+    {
+      "portal": "CT-e", "id": "U8zlPsEGk4o=", "titulo": "Nota Técnica CT-e 2026.005 v1.01", "publicada": "2026-12-03", "documentos": ["CT-e"],
+      "muda": "Marca para 14/12/2026 a entrada em Produção dos campos do Simples Nacional no CT-e.",
+      "detalhes": "A versão 1.02, de 24/12/2026, manteve os campos e adiou as regras para 01/03/2027.",
+      "paraQuem": "Transportadoras do Simples Nacional.",
+      "quando": "Campos em Produção desde 14/12/2026.",
+      "afeta": "Não", "porque": "São campos de quem emite, e o CentralHUB só lê CT-e."
+    },
+    {
+      "portal": "NF-e", "id": "zSgnErINMF8=", "titulo": "Nota Técnica 2026.005 v1.01", "publicada": "2026-12-02", "documentos": ["NF-e", "NFC-e"],
+      "muda": "Os campos do Simples Nacional na NF-e e na NFC-e entram em Produção em 14/12/2026, e não mais em 16/11/2026.",
+      "detalhes": "Quem é do Simples passa a informar, em cada item, o código da atividade. Quem optou por pagar o IBS e a CBS pelo regime regular informa também essa opção.",
+      "paraQuem": "Empresas do Simples Nacional que emitem NF-e ou NFC-e.",
+      "quando": "Campos em Produção desde 14/12/2026. O evento de tributação do Simples ainda não tem data.",
+      "afeta": "Não", "porque": "São campos de quem emite, e o CentralHUB só lê NF-e."
+    },
+    {
+      "portal": "NF-e", "id": "G/xTZsy3NEA=", "titulo": "Nota Técnica 2026.006 v1.02", "publicada": "2026-12-02", "documentos": ["NF-e", "NFC-e"],
+      "muda": "Os campos que ligam a nota ao pagamento (split payment) entram em Produção em 14/12/2026, e não mais em 16/11/2026.",
+      "detalhes": "São preparatórios. Não há exigência de preencher em 2026: só valem quando o split payment começar, o que está previsto para 2027.",
+      "paraQuem": "Quem emite NF-e ou NFC-e.",
+      "quando": "Campos em Produção desde 14/12/2026, sem obrigação de uso por enquanto.",
+      "afeta": "Não", "porque": "São campos de quem emite, e o CentralHUB já conhece o nome do evento novo (110300)."
+    },
+    {
+      "portal": "NF-e", "id": "rOcNQUi7Alw=", "titulo": "Nota Técnica 2026.008 v1.02", "publicada": "2026-12-02", "documentos": ["NF-e", "NFC-e"],
+      "muda": "Os campos do valor líquido do produto (sem nenhum tributo) e do ICMS previsto no pagamento antecipado entram em Produção em 14/12/2026.",
+      "detalhes": "O preenchimento do valor líquido é opcional por enquanto; a nota avisa que será obrigatório no futuro.",
+      "paraQuem": "Quem emite NF-e ou NFC-e.",
+      "quando": "Campos em Produção desde 14/12/2026. Uma das regras do ICMS previsto, só em 01/03/2027.",
+      "afeta": "Não", "porque": "São campos de quem emite, e o CentralHUB só lê NF-e."
+    },
+    {
+      "portal": "NFS-e", "id": "nt-009-se-cgnfse-v1-02.pdf", "titulo": "Nota Técnica 009 v1.02", "publicada": "2026-12-02", "documentos": ["NFS-e"],
+      "muda": "A chave da NFS-e passa a levar a série da DPS e um código que pode ter letras. A nota também passa a dizer quando foi emitida por procurador ou representante.",
+      "paraQuem": "Todos que emitem, recebem ou guardam NFS-e do padrão nacional.",
+      "quando": "Em Produção desde 08/12/2026, com a Release 3.",
+      "afeta": "Não", "porque": "O CentralHUB já aceita letras na chave da NFS-e."
+    }
+  ]
+}
